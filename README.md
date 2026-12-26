@@ -18,12 +18,12 @@ Download genuine data from the source and record its exact filename, segment, da
 ## Features
 - Input checks for date, symbol, and positive close price
 - Daily returns, rolling annualized volatility, running peak, and drawdown
-- Configurable volatility flag with an explanation
+- Configurable volatility flag with an explanation; insufficient history is labeled explicitly
 - CSV output suitable for Power BI
 - BA artifacts: charter, requirements, user stories, AS-IS/TO-BE, gap analysis, RTM, test cases, dashboard specification
 
-## Run
-```bash
+## Test
+\`\`\`bash\npython -m unittest discover -s tests -v\n\`\`\`\n\n## Run\n```bash
 pip install -r requirements.txt
 python src/analyze_market.py --input data/raw/YOUR_NSE_FILE.csv --output outputs/daily_risk_metrics.csv
 ```
