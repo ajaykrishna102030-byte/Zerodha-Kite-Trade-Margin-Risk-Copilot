@@ -1,0 +1,15 @@
+ID,Requirement,Implementation,Test,Status
+BR1,Risk overview,Metrics pipeline + dashboard spec,TC01,Defined
+BR2,Explainable flags,Threshold and reason fields,TC05,Implemented
+BR3,Source provenance,Source log + README,TC06,Defined
+BR4,Limitations,README + charter,TC06,Defined
+FR1,Load CSV,CLI input,TC01,Implemented
+FR2,Required columns,Validation,TC02,Implemented
+FR3,Invalid/duplicate checks,Data cleaning,TC03,Partially implemented
+FR4,Sort records,Group/date sorting,TC01,Implemented
+FR5,Returns,pct_change,TC01,Implemented
+FR6,Rolling volatility,Rolling std annualized,TC01,Implemented
+FR7,Drawdown,cummax calculation,TC01,Implemented
+FR8,Flag and reason,Configurable rule,TC05,Implemented
+FR9,CSV output,to_csv,TC01,Implemented
+FR10,Column mapping,CLI arguments,TC02,Implemented
